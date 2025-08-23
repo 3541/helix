@@ -82,4 +82,6 @@ in
     '';
 
     meta.mainProgram = "hx";
+
+    buildFeatures = ["git" "steel"];
   })
