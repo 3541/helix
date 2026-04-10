@@ -796,20 +796,6 @@ name = "gomod"
 source = { git = "https://github.com/camdencheek/tree-sitter-go-mod", rev = "6efb59652d30e0e9cd5f3b3a669afd6f1a926d3c" }
 
 [[language]]
-name = "gotmpl"
-scope = "source.gotmpl"
-injection-regex = "gotmpl"
-file-types = ["gotmpl"]
-comment-token = "//"
-block-comment-tokens = { start = "/*", end = "*/" }
-language-servers = [ "gopls" ]
-indent = { tab-width = 2, unit = " " }
-
-[[grammar]]
-name = "gotmpl"
-source = { git = "https://github.com/dannylongeuay/tree-sitter-go-template", rev = "395a33e08e69f4155156f0b90138a6c86764c979" }
-
-[[language]]
 name = "gowork"
 scope = "source.gowork"
 injection-regex = "gowork"
@@ -3945,15 +3931,6 @@ language-servers = [
     "diagnostics",
   ], name = "bash-language-server" },
 ]
-
-[[language]]
-name = "helm"
-grammar = "gotmpl"
-scope = "source.helm"
-roots = ["Chart.yaml"]
-comment-token = "#"
-language-servers = ["helm_ls"]
-file-types = [ { glob = "templates/*.yaml" }, { glob = "templates/*.yml" }, { glob = "templates/_*.tpl"}, { glob = "templates/NOTES.txt" } ]
 
 [[language]]
 name = "glimmer"
